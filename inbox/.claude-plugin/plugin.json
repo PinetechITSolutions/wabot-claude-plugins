@@ -11,8 +11,16 @@
   "homepage": "https://docs.wabot.shop/integrations/claude",
   "repository": "https://github.com/PinetechITSolutions/wabot-claude-plugins",
   "license": "MIT",
-  "keywords": ["whatsapp", "wabot", "inbox", "customer-support", "sales", "replies", "team"],
-  "icon": "./logo.png",
+  "keywords": [
+    "whatsapp",
+    "wabot",
+    "inbox",
+    "customer-support",
+    "sales",
+    "replies",
+    "team"
+  ],
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://docs.wabot.shop/integrations/claude",
   "supportUrl": "https://wabot.shop/contact/",
   "privacyPolicyUrl": "https://wabot.shop/privacy-policy-2/",
