@@ -1,7 +1,7 @@
 {
   "name": "wabot-whatsapp-campaigns",
   "displayName": "WhatsApp Campaigns by Wabot",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Plan, send and measure WhatsApp Business campaigns from Claude: build an audience with tags and filters, draft a campaign on an approved template, launch or schedule it after you confirm, and read delivered, read and reply numbers. Needs a Wabot account with a connected WhatsApp Business number.",
   "author": {
     "name": "Pinetech IT Solutions",
