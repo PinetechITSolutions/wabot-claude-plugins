@@ -17,7 +17,7 @@ Both take `from` and `to` as `YYYY-MM-DD` in the account's time zone. The defaul
 ## Reading the numbers
 
 - Each response time comes as `clock` (all hours) and `working` (only minutes inside working hours). A customer who writes at 22:00 and is answered at 09:05 the next morning waited 5 working minutes. Lead with the working figure when it exists; it is the fair one.
-- `working` values are empty until an admin sets working hours in Wabot under **Settings > Team members > Working hours**. If they are empty, say so and say where to set them. Do not present clock times as if they were working times.
+- `working` values are empty until an admin sets working hours in the Wabot app, on the **Team members** page under **Working hours**. If they are empty, say so and say where to set them. Do not present clock times as if they were working times.
 - `missed_waits_in_hours` counts chats assigned to a member that started inside their hours and waited more than 15 working minutes.
 - Outside hours, the waiting report shows how many customers got an AI agent or workflow reply first, and how long the rest waited from opening time.
 

@@ -49,4 +49,4 @@ When prices, hours or policies change, remove the old entry and add the new one 
 
 ## Privacy
 
-Do not add customers' personal details, staff phone numbers that are not public, passwords or internal notes to the knowledge. The agent may repeat anything in it to any customer.
+Do not add customers' personal details, staff phone numbers that are not public, sign-in details or internal notes to the knowledge. The agent may repeat anything in it to any customer.
