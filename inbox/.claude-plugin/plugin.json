@@ -1,0 +1,20 @@
+{
+  "name": "wabot-whatsapp-inbox",
+  "displayName": "WhatsApp Inbox by Wabot",
+  "version": "1.0.0",
+  "description": "Work your WhatsApp Business inbox from Claude: see which customers are waiting, read what they asked, reply inside the 24-hour window or with an approved template, tag the contact, and check your team's response times. Needs a Wabot account with a connected WhatsApp Business number.",
+  "author": {
+    "name": "Pinetech IT Solutions",
+    "email": "hello@wabot.shop",
+    "url": "https://wabot.shop"
+  },
+  "homepage": "https://docs.wabot.shop/integrations/claude",
+  "repository": "https://github.com/PinetechITSolutions/wabot-claude-plugins",
+  "license": "MIT",
+  "keywords": ["whatsapp", "wabot", "inbox", "customer-support", "sales", "replies", "team"],
+  "icon": "./logo.png",
+  "documentationUrl": "https://docs.wabot.shop/integrations/claude",
+  "supportUrl": "https://wabot.shop/contact/",
+  "privacyPolicyUrl": "https://wabot.shop/privacy-policy-2/",
+  "termsOfServiceUrl": "https://wabot.shop/terms-conditions/"
+}

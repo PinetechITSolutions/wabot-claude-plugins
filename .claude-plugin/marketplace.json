@@ -1,0 +1,27 @@
+{
+  "name": "pinetech-wabot-plugins",
+  "owner": {
+    "name": "Pinetech IT Solutions",
+    "email": "hello@wabot.shop"
+  },
+  "metadata": {
+    "description": "Wabot plugins for WhatsApp Business work in Claude: inbox, campaigns and AI agent"
+  },
+  "plugins": [
+    {
+      "name": "wabot-whatsapp-inbox",
+      "source": "./inbox",
+      "description": "Find the WhatsApp chats waiting for a reply, answer them, tag contacts and check team response times."
+    },
+    {
+      "name": "wabot-whatsapp-campaigns",
+      "source": "./campaigns",
+      "description": "Build an audience, draft and launch WhatsApp campaigns, and read the results."
+    },
+    {
+      "name": "wabot-whatsapp-ai-agent",
+      "source": "./ai-agent",
+      "description": "Set up, teach, test and troubleshoot an AI agent that answers WhatsApp customers."
+    }
+  ]
+}
