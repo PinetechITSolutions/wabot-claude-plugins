@@ -1,7 +1,7 @@
 {
   "name": "wabot-whatsapp-inbox",
   "displayName": "WhatsApp Inbox by Wabot",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Work your WhatsApp Business inbox from Claude: see which customers are waiting, read what they asked, reply inside the 24-hour window or with an approved template, tag the contact, and check your team's response times. Needs a Wabot account with a connected WhatsApp Business number.",
   "author": {
     "name": "Pinetech IT Solutions",
