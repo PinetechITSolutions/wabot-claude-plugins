@@ -28,10 +28,10 @@ The audience is a tag, a list of `contact_ids`, or both. If the user has not got
 - `name`: a clear name the user will recognise later.
 - `template_name`: the approved template.
 - `tag` and/or `contact_ids`: the audience.
-- `body_values`: one value per variable in the template body, in order. Use `"{contact.name}"` for each contact's own name, `"{contact.phone}"` for their number, or fixed text such as `"20%"`.
-- `name_fallback`: what to use for `"{contact.name}"` when a contact has no name, for example `"there"`. Always set it when the body uses the name.
-- `media_url`: a public `https` link, needed when the template has an image, video or document header.
-- `button_link`: a public `https` link for the template's link button; leave out to use the template's own link.
+- `body_values`: one value per variable in the template body, in order: each contact's own name, their number, or fixed text such as `"20%"`. The tool's description gives the exact placeholder for the name and for the number.
+- `name_fallback`: what to use for the name placeholder when a contact has no name, for example `"there"`. Always set it when the body uses the name.
+- `media_url`: a public, secure link, needed when the template has an image, video or document header.
+- `button_link`: a public, secure link for the template's link button; leave out to use the template's own link.
 - `whatsappPhoneId`: the number to send from when the account has several (`list_channels`).
 
 The answer says `ready_to_launch`, or lists what is `still_needed`. If something is still needed, make a new draft with it filled in.

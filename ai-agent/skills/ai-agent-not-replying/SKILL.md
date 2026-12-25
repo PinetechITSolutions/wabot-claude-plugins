@@ -36,4 +36,4 @@ Ask the user to send a message from a phone that is not a team member's own chat
 
 ## If nothing explains it
 
-Say plainly what was checked and that it all looks right, and point the user to Wabot support at hello@wabot.shop with the customer's number and the time of the unanswered message. Do not guess at a cause.
+Say plainly what was checked and that it all looks right, and point the user to Wabot support with the customer's number and the time of the unanswered message. The user reaches support from **Help** in the Wabot menu, and the contact details are also in this plugin's README. Do not guess at a cause.
