@@ -18,7 +18,7 @@ The AI agent answers general questions from the knowledge entries of its WhatsAp
 | What | Fields | Use for |
 | --- | --- | --- |
 | A typed entry | `title` + `content` (up to 20,000 characters) | Prices, opening hours, policies, FAQs, text from a document |
-| Web pages | `urls` (up to 20 public `https` addresses) | The pricing page, the FAQ page, a services page |
+| Web pages | `urls` (up to 20 public, secure page addresses) | The pricing page, the FAQ page, a services page |
 | A sitemap | `sitemap` (its first 50 pages are read) | A whole small website |
 
 Web pages and sitemaps are read in the background. They appear in `list_ai_knowledge` once indexed, so check again after a minute before telling the user they are in.

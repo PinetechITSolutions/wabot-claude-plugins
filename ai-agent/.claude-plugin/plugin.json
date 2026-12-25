@@ -1,7 +1,7 @@
 {
   "name": "wabot-whatsapp-ai-agent",
   "displayName": "WhatsApp AI Agent by Wabot",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "Set up an AI agent that answers your WhatsApp Business customers: write its instructions, teach it from your website or your own text, try it in Test mode, switch it on, and find out why it is not replying. Needs a Wabot account with a connected WhatsApp Business number.",
   "author": {
     "name": "Pinetech IT Solutions",

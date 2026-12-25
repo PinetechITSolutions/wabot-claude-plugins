@@ -38,13 +38,9 @@ Run `search_contacts` with `limit: 1` first to get `total`, and tell the user th
 
 ## 3. Tag in one call
 
-Do not page through contacts to tag them. Pass the same filters to `tag_contacts` as `match`:
+Do not page through contacts to tag them. Pass the same filters to `tag_contacts` as `match`. For example, the tag `winback-march` with `no_messages_since` 2026-01-01 in `match` tags everyone with no messages since that day.
 
-```
-tag_contacts { "tag": "winback-march", "match": { "no_messages_since": "2026-01-01" } }
-```
-
-One call tags up to 20,000 matching contacts and creates the tag if it is new. If more match, narrow with `created_after` / `created_before` and tag in parts. `{"all": true}` tags every contact; confirm with the user before using it.
+One call tags up to 20,000 matching contacts and creates the tag if it is new. If more match, narrow with `created_after` / `created_before` and tag in parts. `match` with `all` set to true tags every contact; confirm with the user before using it.
 
 Use a clear, dated tag name for a one-off audience (`diwali-offer-2026`) so it is easy to find and does not mix with standing tags such as `customer`.
 
